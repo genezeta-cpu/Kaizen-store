@@ -1,80 +1,6 @@
 {
   "products": [
     {
-      "id": 1,
-      "name": "Max + Prime (1 pantalla 30 días)",
-      "category": "Ofertas",
-      "desc": "Max + prime video ",
-      "image": "/images/uploads/1000294582.png",
-      "options": [
-        {
-          "label": "1 Mes",
-          "price": 3400
-        }
-      ],
-      "inStock": true
-    },
-    {
-      "inStock": true,
-      "id": 5,
-      "name": "MAX Platino Completa",
-      "category": "Streaming",
-      "desc": "Max Platino: cuenta completa con acceso total.\nHasta 4 pantallas en simultáneo.\nCalidad de video hasta 4K UHD + HDR.\nAudio Dolby Atmos (sonido envolvente).\nContenido sin anuncios.\nDescargas disponibles y múltiples perfiles.",
-      "options": [
-        {
-          "label": "1 mes",
-          "price": 7000
-        }
-      ],
-      "image": "/images/uploads/images.jfif"
-    },
-    {
-      "id": 2,
-      "name": "Adobe Photoshop",
-      "category": "Productividad",
-      "desc": "Licencia individual de Photoshop, edición y retoque fotográfico profesional.",
-      "image": "",
-      "options": [
-        {
-          "label": "1 Mes",
-          "price": 0
-        },
-        {
-          "label": "12 Meses",
-          "price": 0
-        }
-      ],
-      "inStock": true
-    },
-    {
-      "id": 3,
-      "name": "Antivirus Premium",
-      "category": "Utilidades",
-      "desc": "Licencia original de antivirus con protección completa multi-dispositivo.",
-      "image": "",
-      "options": [
-        {
-          "label": "1 Año",
-          "price": 0
-        }
-      ],
-      "inStock": true
-    },
-    {
-      "id": 4,
-      "name": "Microsoft Office 365",
-      "category": "Productividad",
-      "desc": "Licencia anual de Office 365 con Word, Excel, PowerPoint y Outlook.",
-      "image": "/images/uploads/vecteezy_microsoft-365-logo-vector-vector-microsoft-365-editorial_.jpg",
-      "options": [
-        {
-          "label": "12 Meses",
-          "price": 5800
-        }
-      ],
-      "inStock": true
-    },
-    {
       "inStock": true,
       "id": 6,
       "name": "MAX",
@@ -111,6 +37,100 @@
           "price": 4500
         }
       ]
+    },
+    {
+      "inStock": true,
+      "id": 5,
+      "name": "MAX Platino Completa",
+      "category": "Streaming",
+      "desc": "Max Platino: cuenta completa con acceso total.\nHasta 4 pantallas en simultáneo.\nCalidad de video hasta 4K UHD + HDR.\nAudio Dolby Atmos (sonido envolvente).\nContenido sin anuncios.\nDescargas disponibles y múltiples perfiles.",
+      "options": [
+        {
+          "label": "1 mes",
+          "price": 7000
+        }
+      ],
+      "image": "/images/uploads/images.jfif"
+    },
+    {
+      "id": 1,
+      "name": "Max + Prime (1 pantalla 30 días)",
+      "category": "Ofertas",
+      "desc": "Max + prime video ",
+      "image": "/images/uploads/1000294582.png",
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 3400
+        }
+      ],
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "PRIME VIDEO",
+      "category": "Streaming",
+      "desc": "",
+      "image": "/images/uploads/amazon-prime-video-seeklogo.png",
+      "options": [
+        {
+          "label": " Mes / 1 Pantalla",
+          "price": 1800
+        },
+        {
+          "label": "2 Meses / 1 Pantalla",
+          "price": 3200
+        },
+        {
+          "label": "3 Meses / 1 Pantalla",
+          "price": 4200
+        },
+        {
+          "label": "1 Mes / 2 Pantallas",
+          "price": 3000
+        },
+        {
+          "label": "2 Meses / 2 Pantallas",
+          "price": 5100
+        },
+        {
+          "label": "3 Meses / 2 Pantallas",
+          "price": 7400
+        },
+        {
+          "label": "Cuenta Completa (6 Perfiles / 3 Pantallas / 30 días)",
+          "price": 5300
+        }
+      ],
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Antivirus Premium",
+      "category": "Utilidades",
+      "desc": "Licencia original de antivirus con protección completa multi-dispositivo.",
+      "image": "",
+      "options": [
+        {
+          "label": "1 Año",
+          "price": 0
+        }
+      ],
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "name": "Microsoft Office 365",
+      "category": "Productividad",
+      "desc": "Licencia anual de Office 365 con Word, Excel, PowerPoint y Outlook.",
+      "image": "/images/uploads/vecteezy_microsoft-365-logo-vector-vector-microsoft-365-editorial_.jpg",
+      "options": [
+        {
+          "label": "12 Meses",
+          "price": 5800
+        }
+      ],
+      "inStock": true
     }
   ]
 }
