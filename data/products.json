@@ -53,20 +53,6 @@
       "image": "/images/uploads/images.jfif"
     },
     {
-      "id": 1,
-      "name": "Max + Prime (1 pantalla 30 días)",
-      "category": "Ofertas",
-      "desc": "Max + prime video ",
-      "image": "/images/uploads/1000294582.png",
-      "options": [
-        {
-          "label": "1 Mes",
-          "price": 3400
-        }
-      ],
-      "inStock": true
-    },
-    {
       "id": 2,
       "name": "PRIME VIDEO",
       "category": "Streaming",
@@ -103,6 +89,20 @@
         }
       ],
       "inStock": true
+    },
+    {
+      "id": 1,
+      "name": "Max + Prime (1 pantalla 30 días)",
+      "category": "Ofertas",
+      "desc": "Max + prime video ",
+      "image": "/images/uploads/1000294582.png",
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 3400
+        }
+      ],
+      "inStock": false
     },
     {
       "id": 3,
