@@ -106,14 +106,18 @@
     },
     {
       "id": 3,
-      "name": "Antivirus Premium",
-      "category": "Utilidades",
-      "desc": "Licencia original de antivirus con protección completa multi-dispositivo.",
-      "image": "",
+      "name": "CRUNCHYROLL",
+      "category": "Streaming",
+      "desc": "",
+      "image": "/images/uploads/crunchyroll-seeklogo.png",
       "options": [
         {
-          "label": "1 Año",
-          "price": 0
+          "label": "Perfil privado (1 Perfil / 30 días)",
+          "price": 3500
+        },
+        {
+          "label": "Cuenta completa Mega Fan (5 Perfiles / 30 días)",
+          "price": 7900
         }
       ],
       "inStock": true
