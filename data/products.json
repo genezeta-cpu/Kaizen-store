@@ -15,6 +15,20 @@
       "inStock": true
     },
     {
+      "inStock": true,
+      "id": 5,
+      "name": "MAX Platino Completa",
+      "category": "Streaming",
+      "desc": "Max Platino: cuenta completa con acceso total.\nHasta 4 pantallas en simultáneo.\nCalidad de video hasta 4K UHD + HDR.\nAudio Dolby Atmos (sonido envolvente).\nContenido sin anuncios.\nDescargas disponibles y múltiples perfiles.",
+      "options": [
+        {
+          "label": "1 mes",
+          "price": 7000
+        }
+      ],
+      "image": "/images/uploads/images.jfif"
+    },
+    {
       "id": 2,
       "name": "Adobe Photoshop",
       "category": "Productividad",
@@ -59,6 +73,44 @@
         }
       ],
       "inStock": true
+    },
+    {
+      "inStock": true,
+      "id": 6,
+      "name": "MAX",
+      "category": "Streaming",
+      "desc": "Max Standard: cuenta completa con acceso total.\nHasta 2 pantallas en simultáneo.\nCalidad de video hasta Full HD (1080p).\nAudio estándar (sin Dolby Atmos).\nDescargas disponibles y múltiples perfiles.",
+      "image": "/images/uploads/images.jfif",
+      "options": [
+        {
+          "label": "1 Mes / 1 Perfil",
+          "price": 1800
+        },
+        {
+          "label": "2 Meses / 1 Perfil",
+          "price": 3000
+        },
+        {
+          "label": "3 Meses / 1 Perfil",
+          "price": 4800
+        },
+        {
+          "label": "1 Mes / 2 Perfiles",
+          "price": 3000
+        },
+        {
+          "label": " 2 Meses / 2 Perfiles",
+          "price": 5300
+        },
+        {
+          "label": "3 Meses / 2 Perfiles",
+          "price": 6200
+        },
+        {
+          "label": "Estándar sin anuncios (5 Perfiles / 30 días)",
+          "price": 4500
+        }
+      ]
     }
   ]
 }
