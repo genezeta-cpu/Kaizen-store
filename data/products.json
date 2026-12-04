@@ -124,17 +124,56 @@
     },
     {
       "id": 4,
-      "name": "Microsoft Office 365",
-      "category": "Productividad",
-      "desc": "Licencia anual de Office 365 con Word, Excel, PowerPoint y Outlook.",
-      "image": "/images/uploads/vecteezy_microsoft-365-logo-vector-vector-microsoft-365-editorial_.jpg",
+      "name": "PARAMOUNT",
+      "category": "Streaming",
+      "desc": "",
+      "image": "/images/uploads/paramount-seeklogo.png",
       "options": [
         {
-          "label": "12 Meses",
-          "price": 5800
+          "label": " 1 MES / 1 PANTALLA / COMPLETA",
+          "price": 4400
         }
       ],
       "inStock": true
+    },
+    {
+      "inStock": true,
+      "id": 7,
+      "name": "APPLE TV",
+      "category": "Streaming",
+      "options": [
+        {
+          "label": "1 pantalla SIN MLS (SIN DEPORTE)",
+          "price": 1800
+        },
+        {
+          "label": "1 pantalla CON MLS (CON DEPORTE)",
+          "price": 2900
+        }
+      ],
+      "image": "/images/uploads/apple-tv-logo-png_seeklogo-314167.png"
+    },
+    {
+      "inStock": true,
+      "id": 8,
+      "name": "DISNEY +",
+      "category": "Streaming",
+      "desc": "Disney Premium: incluye todo el contenido de Disney+ + deportes.\nDisney Hulu: incluye todo el contenido de Disney+ (igual que Premium) pero sin deportes.\nDisney Standard: incluye todo el contenido de Disney+, sin deportes y con anuncios.",
+      "options": [
+        {
+          "label": "Standard (1 Pantalla / 30 días)",
+          "price": 2100
+        },
+        {
+          "label": " Premium 4K (1 Pantalla / 30 días)",
+          "price": 4500
+        },
+        {
+          "label": "USA + Hulu (1 Pantalla / 30 días)",
+          "price": 1800
+        }
+      ],
+      "image": "/images/uploads/disney-logo-png_seeklogo-367805.png"
     }
   ]
 }
