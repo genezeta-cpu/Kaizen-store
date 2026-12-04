@@ -56,7 +56,7 @@
       "id": 2,
       "name": "PRIME VIDEO",
       "category": "Streaming",
-      "desc": "",
+      "desc": "prime video",
       "image": "/images/uploads/amazon-prime-video-seeklogo.png",
       "options": [
         {
@@ -108,7 +108,7 @@
       "id": 3,
       "name": "CRUNCHYROLL",
       "category": "Streaming",
-      "desc": "",
+      "desc": "CRUNCHYROLL",
       "image": "/images/uploads/crunchyroll-seeklogo.png",
       "options": [
         {
@@ -126,7 +126,7 @@
       "id": 4,
       "name": "PARAMOUNT",
       "category": "Streaming",
-      "desc": "",
+      "desc": "PARAMOUNT",
       "image": "/images/uploads/paramount-seeklogo.png",
       "options": [
         {
@@ -151,7 +151,8 @@
           "price": 2900
         }
       ],
-      "image": "/images/uploads/apple-tv-logo-png_seeklogo-314167.png"
+      "image": "/images/uploads/apple-tv-logo-png_seeklogo-314167.png",
+      "desc": "APPLE TV"
     },
     {
       "inStock": true,
@@ -186,7 +187,8 @@
           "label": " 1 Mes / 3 Pantallas",
           "price": 10000
         }
-      ]
+      ],
+      "image": "/images/uploads/images-1-.png"
     }
   ]
 }
