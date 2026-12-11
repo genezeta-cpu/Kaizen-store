@@ -1,194 +1,832 @@
 {
   "products": [
     {
-      "inStock": true,
-      "id": 6,
-      "name": "MAX",
+      "id": 1,
+      "name": "Netflix",
       "category": "Streaming",
-      "desc": "Max Standard: cuenta completa con acceso total.\nHasta 2 pantallas en simultáneo.\nCalidad de video hasta Full HD (1080p).\nAudio estándar (sin Dolby Atmos).\nDescargas disponibles y múltiples perfiles.",
-      "image": "/images/uploads/images.jfif",
+      "desc": "La plataforma de streaming más popular del mundo. Películas, series y documentales originales.",
+      "image": "",
+      "inStock": true,
       "options": [
         {
-          "label": "1 Mes / 1 Perfil",
-          "price": 1800
+          "label": "1 Pantalla / 1 Mes",
+          "price": 3500
         },
         {
-          "label": "2 Meses / 1 Perfil",
-          "price": 3000
+          "label": "1 Pantalla / 3 Meses",
+          "price": 9500
         },
         {
-          "label": "3 Meses / 1 Perfil",
-          "price": 4800
+          "label": "2 Pantallas / 1 Mes",
+          "price": 5500
         },
         {
-          "label": "1 Mes / 2 Perfiles",
-          "price": 3000
-        },
-        {
-          "label": " 2 Meses / 2 Perfiles",
-          "price": 5300
-        },
-        {
-          "label": "3 Meses / 2 Perfiles",
-          "price": 6200
-        },
-        {
-          "label": "Estándar sin anuncios (5 Perfiles / 30 días)",
-          "price": 4500
+          "label": "2 Pantallas / 3 Meses",
+          "price": 14500
         }
       ]
     },
     {
-      "inStock": true,
-      "id": 5,
-      "name": "MAX Platino Completa",
-      "category": "Streaming",
-      "desc": "Max Platino: cuenta completa con acceso total.\nHasta 4 pantallas en simultáneo.\nCalidad de video hasta 4K UHD + HDR.\nAudio Dolby Atmos (sonido envolvente).\nContenido sin anuncios.\nDescargas disponibles y múltiples perfiles.",
-      "options": [
-        {
-          "label": "1 mes",
-          "price": 7000
-        }
-      ],
-      "image": "/images/uploads/images.jfif"
-    },
-    {
       "id": 2,
-      "name": "PRIME VIDEO",
+      "name": "Disney+",
       "category": "Streaming",
-      "desc": "prime video",
-      "image": "/images/uploads/amazon-prime-video-seeklogo.png",
+      "desc": "Marvel, Star Wars, Pixar, National Geographic y todo el contenido Disney.",
+      "image": "",
+      "inStock": true,
       "options": [
         {
-          "label": " Mes / 1 Pantalla",
-          "price": 1800
+          "label": "Standard con anuncios · 1 Pantalla / 30 días",
+          "price": 2400
         },
         {
-          "label": "2 Meses / 1 Pantalla",
-          "price": 3200
+          "label": "Premium 4K · 1 Pantalla / 30 días",
+          "price": 5000
         },
         {
-          "label": "3 Meses / 1 Pantalla",
-          "price": 4200
+          "label": "USA + Hulu · 1 Pantalla / 30 días",
+          "price": 2000
         },
         {
-          "label": "1 Mes / 2 Pantallas",
-          "price": 3000
+          "label": "Cuenta completa Disney+ Hulu Premium sin deporte / 30 días",
+          "price": 9400
         },
         {
-          "label": "2 Meses / 2 Pantallas",
-          "price": 5100
-        },
-        {
-          "label": "3 Meses / 2 Pantallas",
-          "price": 7400
-        },
-        {
-          "label": "Cuenta Completa (6 Perfiles / 3 Pantallas / 30 días)",
-          "price": 5300
+          "label": "Cuenta completa Disney+ Standard con anuncios sin deporte / 30 días",
+          "price": 5400
         }
-      ],
-      "inStock": true
-    },
-    {
-      "id": 1,
-      "name": "Max + Prime (1 pantalla 30 días)",
-      "category": "Ofertas",
-      "desc": "Max + prime video ",
-      "image": "/images/uploads/1000294582.png",
-      "options": [
-        {
-          "label": "1 Mes",
-          "price": 3400
-        }
-      ],
-      "inStock": false
+      ]
     },
     {
       "id": 3,
-      "name": "CRUNCHYROLL",
+      "name": "Max",
       "category": "Streaming",
-      "desc": "CRUNCHYROLL",
-      "image": "/images/uploads/crunchyroll-seeklogo.png",
+      "desc": "Series y películas de HBO, Warner Bros, DC Comics y contenido exclusivo.",
+      "image": "",
+      "inStock": true,
       "options": [
         {
-          "label": "Perfil privado (1 Perfil / 30 días)",
-          "price": 3500
+          "label": "Original · 1 Mes / 1 Perfil",
+          "price": 2000
         },
         {
-          "label": "Cuenta completa Mega Fan (5 Perfiles / 30 días)",
-          "price": 7900
+          "label": "Original · 2 Meses / 1 Perfil",
+          "price": 3400
+        },
+        {
+          "label": "Original · 3 Meses / 1 Perfil",
+          "price": 5400
+        },
+        {
+          "label": "Original · 1 Mes / 2 Perfiles",
+          "price": 3400
+        },
+        {
+          "label": "Original · 2 Meses / 2 Perfiles",
+          "price": 6000
+        },
+        {
+          "label": "Original · 3 Meses / 2 Perfiles",
+          "price": 7000
+        },
+        {
+          "label": "Completa Estándar sin anuncios · 5 Perfiles / 30 días",
+          "price": 5000
         }
-      ],
-      "inStock": true
+      ]
     },
     {
       "id": 4,
-      "name": "PARAMOUNT",
+      "name": "Prime Video",
       "category": "Streaming",
-      "desc": "PARAMOUNT",
-      "image": "/images/uploads/paramount-seeklogo.png",
+      "desc": "Películas, series originales de Amazon y contenido exclusivo.",
+      "image": "",
+      "inStock": true,
       "options": [
         {
-          "label": " 1 MES / 1 PANTALLA / COMPLETA",
-          "price": 4400
+          "label": "Original · 1 Mes / 1 Pantalla",
+          "price": 2000
+        },
+        {
+          "label": "Original · 2 Meses / 1 Pantalla",
+          "price": 3600
+        },
+        {
+          "label": "Original · 3 Meses / 1 Pantalla",
+          "price": 4600
+        },
+        {
+          "label": "Original · 1 Mes / 2 Pantallas",
+          "price": 3400
+        },
+        {
+          "label": "Original · 2 Meses / 2 Pantallas",
+          "price": 5800
+        },
+        {
+          "label": "Original · 3 Meses / 2 Pantallas",
+          "price": 8400
+        },
+        {
+          "label": "Cuenta completa · 6 Perfiles / 3 Pantallas / 30 días",
+          "price": 6000
         }
-      ],
-      "inStock": true
+      ]
     },
     {
-      "inStock": true,
-      "id": 7,
-      "name": "APPLE TV",
+      "id": 5,
+      "name": "Paramount+",
       "category": "Streaming",
+      "desc": "CBS, MTV, Nickelodeon, Comedy Central y deportes en vivo.",
+      "image": "",
+      "inStock": true,
       "options": [
         {
-          "label": "1 pantalla SIN MLS (SIN DEPORTE)",
+          "label": "1 Mes / 1 Pantalla / Completa",
+          "price": 5000
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Star+",
+      "category": "Streaming",
+      "desc": "Deportes en vivo de ESPN, películas y series para adultos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 2500
+        },
+        {
+          "label": "3 Meses",
+          "price": 6500
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Apple TV+",
+      "category": "Streaming",
+      "desc": "Series y películas originales de Apple de alta calidad.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Pantalla SIN MLS (sin deporte)",
+          "price": 2000
+        },
+        {
+          "label": "1 Pantalla CON MLS (con deporte)",
+          "price": 3200
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Crunchyroll",
+      "category": "Anime",
+      "desc": "El mejor anime del mundo. Simulcasts directo desde Japón.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "Perfil privado · 1 Perfil / 30 días",
+          "price": 4000
+        },
+        {
+          "label": "Cuenta completa Mega Fan · 5 Perfiles / 30 días",
+          "price": 9000
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Spotify Premium",
+      "category": "Música",
+      "desc": "Música sin anuncios, modo offline y calidad extrema.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
           "price": 1800
         },
         {
-          "label": "1 pantalla CON MLS (CON DEPORTE)",
-          "price": 2900
-        }
-      ],
-      "image": "/images/uploads/apple-tv-logo-png_seeklogo-314167.png",
-      "desc": "APPLE TV"
-    },
-    {
-      "inStock": true,
-      "id": 8,
-      "name": "DISNEY +",
-      "category": "Streaming",
-      "desc": "Disney Premium: incluye todo el contenido de Disney+ + deportes.\nDisney Hulu: incluye todo el contenido de Disney+ (igual que Premium) pero sin deportes.\nDisney Standard: incluye todo el contenido de Disney+, sin deportes y con anuncios.",
-      "options": [
-        {
-          "label": "Standard (1 Pantalla / 30 días)",
-          "price": 2100
+          "label": "3 Meses",
+          "price": 4800
         },
         {
-          "label": " Premium 4K (1 Pantalla / 30 días)",
+          "label": "6 Meses",
+          "price": 8500
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "YouTube Premium",
+      "category": "Música",
+      "desc": "YouTube sin anuncios, YouTube Music y reproducción en segundo plano.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 2000
+        },
+        {
+          "label": "3 Meses",
+          "price": 5200
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Deezer",
+      "category": "Música",
+      "desc": "Música en alta fidelidad con modo Flow personalizado.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "Individual · 1 Mes",
+          "price": 2000
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Tidal",
+      "category": "Música",
+      "desc": "Música en calidad HiFi y Master. Para audiófilos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 2200
+        },
+        {
+          "label": "3 Meses",
+          "price": 5800
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Canva Pro",
+      "category": "Productividad",
+      "desc": "Diseño gráfico profesional con miles de plantillas y herramientas.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 3200
+        },
+        {
+          "label": "3 Meses",
+          "price": 6000
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "ChatGPT Plus",
+      "category": "Productividad",
+      "desc": "Acceso a GPT-4, plugins, navegación web y análisis de archivos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 15000
+        },
+        {
+          "label": "3 Meses",
+          "price": 42000
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "NordVPN",
+      "category": "Productividad",
+      "desc": "VPN premium para navegar seguro y acceder a contenido de cualquier país.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 2500
+        },
+        {
+          "label": "3 Meses",
+          "price": 6500
+        },
+        {
+          "label": "1 Año",
+          "price": 18000
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Xbox Game Pass",
+      "category": "Gaming",
+      "desc": "Cientos de juegos para Xbox y PC. Nuevos títulos cada mes.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
           "price": 4500
         },
         {
-          "label": "USA + Hulu (1 Pantalla / 30 días)",
-          "price": 1800
+          "label": "3 Meses",
+          "price": 12000
         }
-      ],
-      "image": "/images/uploads/disney-logo-png_seeklogo-367805.png"
+      ]
     },
     {
+      "id": 17,
+      "name": "PlayStation Plus",
+      "category": "Gaming",
+      "desc": "Juegos mensuales gratis, multijugador online y catálogo de clásicos.",
+      "image": "",
       "inStock": true,
-      "id": 9,
-      "name": "FLUJO TV",
-      "category": "TV en Vivo",
-      "desc": "📡 +5.000 canales en vivo.\n🎬 8.000 películas.\n🍿 4.000 series.\n📲 Funciona en: Celular Android · Android TV · TV Box",
       "options": [
         {
-          "label": " 1 Mes / 3 Pantallas",
+          "label": "1 Mes",
+          "price": 4000
+        },
+        {
+          "label": "3 Meses",
+          "price": 10500
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Combo Streaming",
+      "category": "Combos",
+      "desc": "Netflix + Disney+ + HBO Max + Prime Video. Todo en uno.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 8500
+        },
+        {
+          "label": "3 Meses",
+          "price": 22000
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Combo Música",
+      "category": "Combos",
+      "desc": "Spotify + YouTube Premium. Música sin límites.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 3200
+        },
+        {
+          "label": "3 Meses",
+          "price": 8500
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Combo Full",
+      "category": "Combos",
+      "desc": "Netflix + Disney+ + HBO Max + Spotify + YouTube Premium. El pack completo.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 12000
+        },
+        {
+          "label": "3 Meses",
+          "price": 32000
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Modo Cine",
+      "category": "Streaming",
+      "desc": "Películas y estrenos para ver en hasta 5 dispositivos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 5 Dispositivos",
+          "price": 7000
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Ejercicios en Casa",
+      "category": "Streaming",
+      "desc": "Rutinas y entrenamientos para hacer en casa, en hasta 5 dispositivos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 5 Dispositivos",
+          "price": 7000
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Dramas en Vertical",
+      "category": "Streaming",
+      "desc": "Dramas cortos en formato vertical. Elegí tu app.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "Drama Box · 5 Dispositivos",
+          "price": 8000
+        },
+        {
+          "label": "GoodShort · 5 Dispositivos",
+          "price": 8000
+        },
+        {
+          "label": "FreeReels · 5 Dispositivos",
+          "price": 8000
+        },
+        {
+          "label": "ReelShort · 5 Dispositivos",
+          "price": 8000
+        },
+        {
+          "label": "NetShort · 5 Dispositivos",
+          "price": 8000
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Combos Fin de Semana",
+      "category": "Combos",
+      "desc": "Promo de 2-3 plataformas, 1 pantalla cada una, 30 días.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "Max + Prime (antes $2.000)",
+          "price": 3400
+        },
+        {
+          "label": "Disney Hulu + Max (antes $2.500)",
+          "price": 4400
+        },
+        {
+          "label": "IPTV + Disney Hulu (antes $4.000)",
+          "price": 7200
+        },
+        {
+          "label": "IPTV + Max + Disney Hulu (antes $5.000)",
+          "price": 8600
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Pack Creadores",
+      "category": "Combos",
+      "desc": "Canva + Deezer para creadores de contenido.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "Canva + Deezer (antes $2.200)",
+          "price": 3800
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Perplexity Premium",
+      "category": "Productividad",
+      "desc": "Buscador con IA. Cuenta compartida.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "30 días / Compartida · 1 Dispositivo",
+          "price": 2000
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Nextory",
+      "category": "Productividad",
+      "desc": "Audiolibros y e-books ilimitados.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 2400
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Surfshark VPN",
+      "category": "Productividad",
+      "desc": "VPN para navegar seguro y desbloquear contenido.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Dispositivo / 30 días",
+          "price": 7000
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Avira VPN & Antivirus",
+      "category": "Productividad",
+      "desc": "Protección antivirus y VPN en un solo plan.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes",
+          "price": 3000
+        },
+        {
+          "label": "3 Meses",
+          "price": 4000
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Viki Rakuten",
+      "category": "Streaming",
+      "desc": "Dramas asiáticos y series con subtítulos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "Pantalla privada / 30 días",
+          "price": 3000
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Vix Premium",
+      "category": "Streaming",
+      "desc": "Películas, series y novelas en español.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "Cuenta completa / 30 días",
+          "price": 3000
+        },
+        {
+          "label": "Perfil privado / 30 días",
+          "price": 1600
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "TV Digital",
+      "category": "TV en vivo",
+      "desc": "TV en vivo, canales y deportes.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
+          "price": 12000
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "TV Go",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
+          "price": 9000
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Combos TV",
+      "category": "TV en vivo",
+      "desc": "Dos apps de TV por un solo precio. 30 días, 3 dispositivos por app.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "Power Signals + Lumix",
+          "price": 16000
+        },
+        {
+          "label": "TV Go + Future TV",
+          "price": 16000
+        },
+        {
+          "label": "Multiplay + Vertex",
+          "price": 16000
+        },
+        {
+          "label": "Max Player + TV Plus 2",
+          "price": 16000
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Max Player",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y contenido on demand.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
+          "price": 13000
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "LMIX TV",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 4 Pantallas",
+          "price": 9000
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Argentum Pack",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
+          "price": 15000
+        },
+        {
+          "label": "3 Meses / 3 Pantallas",
+          "price": 22000
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Future TV",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
           "price": 10000
         }
-      ],
-      "image": "/images/uploads/images-1-.png"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "GPlayer",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
+          "price": 10000
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Vertex",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
+          "price": 12000
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "PS Next",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Dispositivo",
+          "price": 7000
+        },
+        {
+          "label": "2 Dispositivos",
+          "price": 9000
+        },
+        {
+          "label": "3 Dispositivos",
+          "price": 11000
+        },
+        {
+          "label": "4 Dispositivos",
+          "price": 13000
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Multiplay TV",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Dispositivo",
+          "price": 8000
+        },
+        {
+          "label": "2 Dispositivos",
+          "price": 10000
+        },
+        {
+          "label": "3 Dispositivos",
+          "price": 12000
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Flujo TV",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
+          "price": 13000
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Stella TV",
+      "category": "TV en vivo",
+      "desc": "TV en vivo y canales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        {
+          "label": "1 Mes / 3 Pantallas",
+          "price": 13000
+        }
+      ]
     }
   ]
 }
