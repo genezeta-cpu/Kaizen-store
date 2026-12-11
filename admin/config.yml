@@ -12,10 +12,10 @@ collections:
     label: "Catálogo"
     files:
       - name: "products"
-        label: "Productos"
+        label: "Servicios"
         file: "data/products.json"
         fields:
-          - label: "Productos"
+          - label: "Servicios"
             name: "products"
             widget: "list"
             summary: "{{fields.name}} — {{fields.category}}"
@@ -26,21 +26,22 @@ collections:
                 name: "category"
                 widget: "select"
                 options:
-                  - "Música"
-                  - "Ofertas"
-                  - "Productividad"
                   - "Streaming"
-                  - "TV en Vivo"
-                  - "Utilidades"
+                  - "Anime"
+                  - "Música"
+                  - "Productividad"
+                  - "Gaming"
+                  - "Combos"
+                  - "TV en vivo"
               - { label: "Descripción", name: "desc", widget: "text" }
               - { label: "Imagen / Logo", name: "image", widget: "image", required: false, choose_url: true }
-              - { label: "¿Hay stock?", name: "inStock", widget: "boolean", default: true, hint: "Desmarcá esto cuando se agote — el producto va a aparecer atenuado con la etiqueta 'Agotado' y no se va a poder comprar." }
-              - label: "Opciones (duración y precio)"
+              - { label: "¿Hay stock?", name: "inStock", widget: "boolean", default: true, hint: "Desmarcá esto cuando se agote — el servicio va a aparecer atenuado con la etiqueta 'Agotado'." }
+              - label: "Opciones (plan y precio)"
                 name: "options"
                 widget: "list"
                 summary: "{{fields.label}} — ${{fields.price}}"
                 fields:
-                  - { label: "Duración (ej: 1 Mes, 12 Meses)", name: "label", widget: "string" }
+                  - { label: "Plan (ej: 1 Mes, 3 Meses)", name: "label", widget: "string" }
                   - { label: "Precio", name: "price", widget: "number" }
 
   - name: "settings"
@@ -50,31 +51,14 @@ collections:
         label: "Configuración"
         file: "data/settings.json"
         fields:
+          - { label: "Logo", name: "logoUrl", widget: "image", required: false }
           - { label: "Número de WhatsApp (con código de país, sin +)", name: "whatsappNumber", widget: "string" }
-          - { label: "Alias de pago", name: "paymentAlias", widget: "string" }
-          - { label: "CBU / CVU", name: "paymentCbu", widget: "string" }
-          - { label: "Titular de la cuenta", name: "paymentTitular", widget: "string" }
-
+          - { label: "Alias de pago", name: "paymentAlias", widget: "string", required: false }
+          - { label: "CBU / CVU", name: "paymentCbu", widget: "string", required: false }
+          - { label: "Titular de la cuenta", name: "paymentTitular", widget: "string", required: false }
           - label: "Categorías del catálogo"
             name: "categories"
             widget: "list"
-            field: { label: "Categoría", name: "category", widget: "string" }
-
-          - label: "Turnos de atención (lunes a viernes)"
-            name: "shifts"
-            widget: "list"
-            summary: "{{fields.open}} a {{fields.close}}"
-            fields:
-              - { label: "Apertura (HH:MM)", name: "open", widget: "string" }
-              - { label: "Cierre (HH:MM)", name: "close", widget: "string" }
-
-          - label: "Feriados (cerrado todo el día)"
-            name: "holidays"
-            widget: "list"
-            summary: "{{fields.date}}"
-            fields:
-              - { label: "Fecha (AAAA-MM-DD)", name: "date", widget: "string" }
-
           - label: "Preguntas frecuentes"
             name: "faqs"
             widget: "list"
@@ -82,11 +66,9 @@ collections:
             fields:
               - { label: "Pregunta", name: "q", widget: "string" }
               - { label: "Respuesta", name: "a", widget: "text" }
-
           - label: "Texto 'Sobre Kaizen Store' — primer párrafo"
             name: "aboutText1"
             widget: "text"
-
           - label: "Texto 'Sobre Kaizen Store' — segundo párrafo"
             name: "aboutText2"
             widget: "text"
