@@ -1,43 +1,45 @@
 {
+  "logoUrl": "images/uploads/kaizen-store-logo.png",
   "whatsappNumber": "5491134973142",
   "paymentAlias": "kaizenstore.777",
   "paymentCbu": "1430001713028273670010",
   "paymentTitular": "Gonzalo Ezequiel Barraza",
+  "loginPassword": "kaizen23",
   "categories": [
-    "Música",
-    "Ofertas",
-    "Productividad",
     "Streaming",
-    "TV en Vivo",
-    "Utilidades"
-  ],
-  "shifts": [
-    { "open": "09:30", "close": "14:00" },
-    { "open": "17:30", "close": "22:00" }
-  ],
-  "holidays": [
-    { "date": "2026-01-01" },
-    { "date": "2026-02-16" },
-    { "date": "2026-02-17" },
-    { "date": "2026-03-24" },
-    { "date": "2026-04-02" },
-    { "date": "2026-04-03" },
-    { "date": "2026-05-01" },
-    { "date": "2026-05-25" },
-    { "date": "2026-06-17" },
-    { "date": "2026-06-20" },
-    { "date": "2026-07-09" },
-    { "date": "2026-08-17" },
-    { "date": "2026-10-12" },
-    { "date": "2026-12-08" },
-    { "date": "2026-12-25" }
+    "Anime",
+    "Música",
+    "Productividad",
+    "Gaming",
+    "Combos",
+    "TV en vivo"
   ],
   "faqs": [
-    { "q": "¿Las licencias son originales?", "a": "Sí, todas nuestras licencias son originales y contamos con autorización para su reventa." },
-    { "q": "¿Cómo recibo mi licencia después de comprar?", "a": "Una vez que enviás tu pedido por WhatsApp, coordinamos el pago y te entregamos la licencia junto con instrucciones de activación." },
-    { "q": "¿Qué medios de pago aceptan?", "a": "Coordinamos el medio de pago directamente por WhatsApp al confirmar tu pedido." },
-    { "q": "¿Tienen garantía?", "a": "Sí, todas las licencias cuentan con garantía de activación. Si tenés algún problema, escribinos por WhatsApp." }
+    {
+      "q": "¿Cómo funciona el servicio?",
+      "a": "Vos comprás las cuentas a precio de revendedor y las revendés a tus clientes. Nosotros te entregamos los datos de acceso y vos se los pasás a tu cliente."
+    },
+    {
+      "q": "¿Las cuentas son compartidas o individuales?",
+      "a": "Depende del servicio. Netflix y Disney+ suelen ser compartidas (perfil propio). Spotify y otros son individuales. Te especificamos al momento de la entrega."
+    },
+    {
+      "q": "¿Qué pasa si la cuenta deja de funcionar?",
+      "a": "Tenés garantía de reemplazo. Si la cuenta falla, nos avisás por WhatsApp y te la reemplazamos sin costo dentro del período contratado."
+    },
+    {
+      "q": "¿Cuánto tardan en entregar?",
+      "a": "La entrega es inmediata una vez acreditado el pago. En minutos tenés los datos de acceso."
+    },
+    {
+      "q": "¿Puedo cambiar los precios?",
+      "a": "Sí, los precios que ves son de revendedor. Vos los marcás como quieras para tus clientes. Mientras más vendás, mejores precios te damos."
+    },
+    {
+      "q": "¿Hacen factura?",
+      "a": "No emitimos factura. Trabajamos con transferencia bancaria o Mercado Pago."
+    }
   ],
-  "aboutText1": "Somos una tienda especializada en licencias originales de software, con autorización para su reventa. Nuestro objetivo es que accedas a las herramientas que necesitás sin pagar de más, con la tranquilidad de que todo lo que vendemos es legítimo.",
-  "aboutText2": "Trabajamos con proveedores autorizados y cada licencia que entregamos cuenta con el respaldo correspondiente. La idea de \"Kaizen\" es la mejora continua — así encaramos también la atención a nuestros clientes."
+  "aboutText1": "Somos Kaizen Store, tu proveedor de confianza de cuentas de streaming, música y productividad. Trabajamos con revendedores de toda Argentina para que puedas armar tu propio negocio desde cero.",
+  "aboutText2": "Nuestro objetivo es simple: darte los mejores precios del mercado, entrega inmediata y soporte real cuando lo necesites. No somos intermediarios, somos tu socio."
 }
