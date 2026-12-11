@@ -91,6 +91,10 @@
         {
           "label": "Completa Estándar sin anuncios · 5 Perfiles / 30 días",
           "price": 5000
+        },
+        {
+          "label": "Platino completa · 1 Mes",
+          "price": 8000
         }
       ]
     },
